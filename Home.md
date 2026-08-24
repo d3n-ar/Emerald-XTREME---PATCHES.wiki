@@ -5,4 +5,4 @@
 This ROM Hack is an Enhancement and Addition type rom hack of Pokemon Emerald.
 
 
-Use the footers to find the information you want.
+Use the sidebar to find the information you want.
