@@ -1,5 +1,3 @@
-# All of the wild encounters are listed here.
-
 ## Route 101
 
 **Route 101 (Day)**
@@ -25,6 +23,7 @@ Zigzagoon, Spearow
 Zigzagoon, Riolu
 *1%:-*
 Duskull
+
 
 
 ## Route 102
@@ -114,6 +113,7 @@ Corphish
 Corphish
 
 
+
 ## Route 103
 
 **Route 103 (Day)**
@@ -199,6 +199,7 @@ Wailmer
 Wailmer
 *1%:-*
 Wailmer
+
 
 
 ## Route 104
@@ -288,6 +289,7 @@ Magikarp
 Magikarp
 
 
+
 ## Route 105
 
 **Route 105 (Day) - Water**
@@ -349,6 +351,7 @@ Wailmer
 Wailmer
 *1%:-*
 Wailmer
+
 
 
 ## Route 110
@@ -436,6 +439,7 @@ Wailmer
 Wailmer
 *1%:-*
 Wailmer
+
 
 
 ## Route 111
@@ -549,6 +553,7 @@ Barboach
 Barboach
 
 
+
 ## Route 112
 
 **Route 112 (Day)**
@@ -576,6 +581,7 @@ Spinarak, Carbink
 Carbink, Diancie
 
 
+
 ## Route 113
 
 **Route 113 (Day)**
@@ -601,6 +607,7 @@ Cherubi, Slugma
 Skarmory
 *1%:-*
 Skarmory, Charmander
+
 
 
 ## Route 114
@@ -714,6 +721,7 @@ Barboach
 Barboach
 
 
+
 ## Route 116
 
 **Route 116 (Day)**
@@ -739,6 +747,7 @@ Nincada, Chingling
 Zubat
 *1%:-*
 Zubat, Cresselia
+
 
 
 ## Route 117
@@ -828,6 +837,7 @@ Corphish
 Corphish
 
 
+
 ## Route 118
 
 **Route 118 (Day)**
@@ -915,6 +925,7 @@ Carvanha
 Carvanha
 
 
+
 ## Route 124
 
 **Route 124 (Day) - Water**
@@ -948,9 +959,10 @@ Wailmer
 Wailmer
 
 
-## Petalburg_woods
 
-**Petalburg_woods (Day)**
+## Petalburg Woods
+
+**Petalburg Woods (Day)**
 *20%:-*
 Poochyena, Wurmple
 *10%:-*
@@ -962,7 +974,7 @@ Taillow, Slakoth
 *1%:-*
 Treecko, Scyther
 
-**Petalburg_woods (Night)**
+**Petalburg Woods (Night)**
 *20%:-*
 Poochyena
 *10%:-*
@@ -975,9 +987,10 @@ Cutiefly, Slakoth
 Treecko, Pinsir
 
 
-## Rusturf_tunnel
 
-**Rusturf_tunnel (Day)**
+## Rusturf Tunnel
+
+**Rusturf Tunnel (Day)**
 *20%:-*
 Whismur
 *10%:-*
@@ -990,9 +1003,10 @@ Igglybuff, Swirlix
 Magearna, Sylveon
 
 
-## Granite_cave_ 1 F
 
-**Granite_cave_ 1 F (Day)**
+## Granite Cave 1f
+
+**Granite Cave 1f (Day)**
 *20%:-*
 Zubat, Makuhita
 *10%:-*
@@ -1005,9 +1019,10 @@ Geodude, Onix
 Geodude, Tangela
 
 
-## Granite_cave_b 1 F
 
-**Granite_cave_b 1 F (Day)**
+## Granite Cave B 1f
+
+**Granite Cave B 1f (Day)**
 *20%:-*
 Zubat, Aron
 *10%:-*
@@ -1020,9 +1035,10 @@ Nosepass, Sableye
 Sableye
 
 
-## Mt_pyre_ 1 F
 
-**Mt_pyre_ 1 F (Day)**
+## Mt Pyre 1f
+
+**Mt Pyre 1f (Day)**
 *20%:-*
 Shuppet
 *10%:-*
@@ -1035,9 +1051,10 @@ Shuppet
 Shuppet, Gengar
 
 
-## Victory_road_ 1 F
 
-**Victory_road_ 1 F (Day)**
+## Victory Road 1f
+
+**Victory Road 1f (Day)**
 *20%:-*
 Golbat, Hariyama
 *10%:-*
@@ -1050,9 +1067,10 @@ Aron, Whismur
 Aron, Whismur
 
 
-## Safari_zone_south
 
-**Safari_zone_south (Day)**
+## Safari Zone South
+
+**Safari Zone South (Day)**
 *20%:-*
 Weedle, Oddish
 *10%:-*
@@ -1065,9 +1083,10 @@ Pikachu, Wobbuffet
 Pikachu, Wobbuffet
 
 
-## Underwater_route 126
 
-**Underwater_route 126 (Day) - Water**
+## Underwater Route 126
+
+**Underwater Route 126 (Day) - Water**
 *60%:-*
 Clauncher
 *30%:-*
@@ -1080,9 +1099,10 @@ Wishiwashi
 Relicanth
 
 
-## Abandoned_ship_rooms_b 1 F
 
-**Abandoned_ship_rooms_b 1 F (Day) - Water**
+## Abandoned Ship Rooms B 1f
+
+**Abandoned Ship Rooms B 1f (Day) - Water**
 *60%:-*
 Tentacool
 *30%:-*
@@ -1094,7 +1114,7 @@ Tentacruel
 *1%:-*
 Tentacruel
 
-**Abandoned_ship_rooms_b 1 F (Day) - Fishing**
+**Abandoned Ship Rooms B 1f (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -1113,9 +1133,10 @@ Tentacruel
 Tentacruel
 
 
-## Granite_cave_b 2 F
 
-**Granite_cave_b 2 F (Day)**
+## Granite Cave B 2f
+
+**Granite Cave B 2f (Day)**
 *20%:-*
 Zubat, Aron
 *10%:-*
@@ -1127,7 +1148,7 @@ Togedemaru, Sableye
 *1%:-*
 Sableye
 
-**Granite_cave_b 2 F (Day) - Rock smash**
+**Granite Cave B 2f (Day) - Rock smash**
 *60%:-*
 Geodude
 *30%:-*
@@ -1140,9 +1161,10 @@ Geodude
 Geodude
 
 
-## Fiery_path
 
-**Fiery_path (Day)**
+## Fiery Path
+
+**Fiery Path (Day)**
 *20%:-*
 Numel
 *10%:-*
@@ -1155,9 +1177,10 @@ Torkoal
 Flareon, Cyndaquil
 
 
-## Meteor_falls_b 1 F_ 2 R
 
-**Meteor_falls_b 1 F_ 2 R (Day)**
+## Meteor Falls B 1f 2r
+
+**Meteor Falls B 1f 2r (Day)**
 *20%:-*
 Golbat
 *10%:-*
@@ -1169,7 +1192,7 @@ Shelgon, Jangmo_o
 *1%:-*
 Cosmog, Cosmoem
 
-**Meteor_falls_b 1 F_ 2 R (Day) - Water**
+**Meteor Falls B 1f 2r (Day) - Water**
 *60%:-*
 Golbat
 *30%:-*
@@ -1181,7 +1204,7 @@ Solrock
 *1%:-*
 Solrock
 
-**Meteor_falls_b 1 F_ 2 R (Day) - Fishing**
+**Meteor Falls B 1f 2r (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -1200,9 +1223,10 @@ Whiscash
 Whiscash
 
 
-## Jagged_pass
 
-**Jagged_pass (Day)**
+## Jagged Pass
+
+**Jagged Pass (Day)**
 *20%:-*
 Numel, Meditite
 *10%:-*
@@ -1213,6 +1237,7 @@ Spoink, Machop
 Numel, Spoink
 *1%:-*
 Numel, Spoink
+
 
 
 ## Route 106
@@ -1278,6 +1303,7 @@ Wailmer
 Omanyte
 
 
+
 ## Route 107
 
 **Route 107 (Day) - Water**
@@ -1339,6 +1365,7 @@ Wailmer
 Wailmer
 *1%:-*
 Kabuto
+
 
 
 ## Route 108
@@ -1404,6 +1431,7 @@ Wailmer
 Wailmer
 
 
+
 ## Route 109
 
 **Route 109 (Day) - Water**
@@ -1465,6 +1493,7 @@ Wailmer
 Wailmer
 *1%:-*
 Wailmer
+
 
 
 ## Route 115
@@ -1554,9 +1583,10 @@ Wailmer
 Wailmer
 
 
-## New_mauville_inside
 
-**New_mauville_inside (Day)**
+## New Mauville Inside
+
+**New Mauville Inside (Day)**
 *20%:-*
 Voltorb, Magnemite
 *10%:-*
@@ -1567,6 +1597,7 @@ Tynamo, Dedenne
 Electrode, Magneton
 *1%:-*
 Emolga, Dedenne
+
 
 
 ## Route 119
@@ -1656,6 +1687,7 @@ Carvanha
 Carvanha
 
 
+
 ## Route 120
 
 **Route 120 (Day)**
@@ -1741,6 +1773,7 @@ Barboach
 Barboach
 *1%:-*
 Barboach
+
 
 
 ## Route 121
@@ -1830,6 +1863,7 @@ Wailmer
 Wailmer
 
 
+
 ## Route 122
 
 **Route 122 (Day) - Water**
@@ -1861,6 +1895,7 @@ Wailmer
 Wailmer
 *1%:-*
 Wailmer
+
 
 
 ## Route 123
@@ -1950,9 +1985,10 @@ Wailmer
 Wailmer
 
 
-## Mt_pyre_ 2 F
 
-**Mt_pyre_ 2 F (Day)**
+## Mt Pyre 2f
+
+**Mt Pyre 2f (Day)**
 *20%:-*
 Duskull, Shuppet
 *10%:-*
@@ -1965,9 +2001,10 @@ Rotom
 Rotom, Yamask
 
 
-## Mt_pyre_ 3 F
 
-**Mt_pyre_ 3 F (Day)**
+## Mt Pyre 3f
+
+**Mt Pyre 3f (Day)**
 *20%:-*
 Gastly
 *10%:-*
@@ -1980,9 +2017,10 @@ Haunter
 Litwick, Frillish
 
 
-## Mt_pyre_ 4 F
 
-**Mt_pyre_ 4 F (Day)**
+## Mt Pyre 4f
+
+**Mt Pyre 4f (Day)**
 *20%:-*
 Duskull
 *10%:-*
@@ -1995,9 +2033,10 @@ Duskull, Spiritomb
 Golett, Dusclops
 
 
-## Mt_pyre_ 5 F
 
-**Mt_pyre_ 5 F (Day)**
+## Mt Pyre 5f
+
+**Mt Pyre 5f (Day)**
 *20%:-*
 Dusclops, Shuppet
 *10%:-*
@@ -2010,9 +2049,10 @@ Duskull, Sandygast
 Yamask_galar, Pumpkaboo
 
 
-## Mt_pyre_ 6 F
 
-**Mt_pyre_ 6 F (Day)**
+## Mt Pyre 6f
+
+**Mt Pyre 6f (Day)**
 *20%:-*
 Cubone
 *10%:-*
@@ -2025,9 +2065,10 @@ Duskull, Lunala
 Phantump, Misdreavus
 
 
-## Mt_pyre_exterior
 
-**Mt_pyre_exterior (Day)**
+## Mt Pyre Exterior
+
+**Mt Pyre Exterior (Day)**
 *20%:-*
 Meditite, Shuppet
 *10%:-*
@@ -2040,9 +2081,10 @@ Wingull
 Landorus, Marshadow
 
 
-## Mt_pyre_summit
 
-**Mt_pyre_summit (Day)**
+## Mt Pyre Summit
+
+**Mt Pyre Summit (Day)**
 *20%:-*
 Shuppet
 *10%:-*
@@ -2055,9 +2097,10 @@ Chimecho
 Tornadus, Darkrai
 
 
-## Granite_cave_stevens_room
 
-**Granite_cave_stevens_room (Day)**
+## Granite Cave Stevens Room
+
+**Granite Cave Stevens Room (Day)**
 *20%:-*
 Zubat, Makuhita
 *10%:-*
@@ -2068,6 +2111,7 @@ Makuhita
 Aron
 *1%:-*
 Beldum
+
 
 
 ## Route 125
@@ -2103,6 +2147,7 @@ Wailmer
 Wailmer
 
 
+
 ## Route 126
 
 **Route 126 (Day) - Water**
@@ -2134,6 +2179,7 @@ Wailmer
 Wailmer
 *1%:-*
 Wailmer
+
 
 
 ## Route 127
@@ -2169,6 +2215,7 @@ Wailmer
 Wailmer
 
 
+
 ## Route 128
 
 **Route 128 (Day) - Water**
@@ -2202,6 +2249,7 @@ Wailmer
 Wailmer
 
 
+
 ## Route 129
 
 **Route 129 (Day) - Water**
@@ -2233,6 +2281,7 @@ Wailmer
 Wailmer
 *1%:-*
 Wailmer
+
 
 
 ## Route 130
@@ -2280,6 +2329,7 @@ Wailmer
 Wailmer
 
 
+
 ## Route 131
 
 **Route 131 (Day) - Water**
@@ -2311,6 +2361,7 @@ Wailmer
 Wailmer
 *1%:-*
 Wailmer
+
 
 
 ## Route 132
@@ -2346,6 +2397,7 @@ Wailmer
 Wailmer
 
 
+
 ## Route 133
 
 **Route 133 (Day) - Water**
@@ -2377,6 +2429,7 @@ Horsea
 Wailmer
 *1%:-*
 Wailmer
+
 
 
 ## Route 134
@@ -2412,9 +2465,10 @@ Wailmer
 Wailmer
 
 
-## Abandoned_ship_hidden_floor_corridors
 
-**Abandoned_ship_hidden_floor_corridors (Day) - Water**
+## Abandoned Ship Hidden Floor Corridors
+
+**Abandoned Ship Hidden Floor Corridors (Day) - Water**
 *60%:-*
 Tentacool
 *30%:-*
@@ -2426,7 +2480,7 @@ Tentacool
 *1%:-*
 Tentacruel
 
-**Abandoned_ship_hidden_floor_corridors (Day) - Fishing**
+**Abandoned Ship Hidden Floor Corridors (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -2445,9 +2499,10 @@ Tentacruel
 Tentacruel
 
 
-## Seafloor_cavern_room 1
 
-**Seafloor_cavern_room 1 (Day)**
+## Seafloor Cavern Room 1
+
+**Seafloor Cavern Room 1 (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2460,9 +2515,10 @@ Gligar, Golbat
 Golbat
 
 
-## Seafloor_cavern_room 2
 
-**Seafloor_cavern_room 2 (Day)**
+## Seafloor Cavern Room 2
+
+**Seafloor Cavern Room 2 (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2475,9 +2531,10 @@ Golbat
 Golbat, Metagross
 
 
-## Seafloor_cavern_room 3
 
-**Seafloor_cavern_room 3 (Day)**
+## Seafloor Cavern Room 3
+
+**Seafloor Cavern Room 3 (Day)**
 *20%:-*
 Diglett, Zubat
 *10%:-*
@@ -2490,9 +2547,10 @@ Golbat
 Golbat
 
 
-## Seafloor_cavern_room 4
 
-**Seafloor_cavern_room 4 (Day)**
+## Seafloor Cavern Room 4
+
+**Seafloor Cavern Room 4 (Day)**
 *20%:-*
 Diglett, Zubat
 *10%:-*
@@ -2505,9 +2563,10 @@ Golbat
 Golbat
 
 
-## Seafloor_cavern_room 5
 
-**Seafloor_cavern_room 5 (Day)**
+## Seafloor Cavern Room 5
+
+**Seafloor Cavern Room 5 (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2520,9 +2579,10 @@ Golbat
 Golbat
 
 
-## Seafloor_cavern_room 6
 
-**Seafloor_cavern_room 6 (Day)**
+## Seafloor Cavern Room 6
+
+**Seafloor Cavern Room 6 (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2534,7 +2594,7 @@ Golbat
 *1%:-*
 Golbat
 
-**Seafloor_cavern_room 6 (Day) - Water**
+**Seafloor Cavern Room 6 (Day) - Water**
 *60%:-*
 Tentacool
 *30%:-*
@@ -2546,7 +2606,7 @@ Golbat
 *1%:-*
 Golbat
 
-**Seafloor_cavern_room 6 (Day) - Fishing**
+**Seafloor Cavern Room 6 (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -2565,9 +2625,10 @@ Wailmer
 Wailmer
 
 
-## Seafloor_cavern_room 7
 
-**Seafloor_cavern_room 7 (Day)**
+## Seafloor Cavern Room 7
+
+**Seafloor Cavern Room 7 (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2579,7 +2640,7 @@ Golbat
 *1%:-*
 Golbat
 
-**Seafloor_cavern_room 7 (Day) - Water**
+**Seafloor Cavern Room 7 (Day) - Water**
 *60%:-*
 Tentacool
 *30%:-*
@@ -2591,7 +2652,7 @@ Golbat
 *1%:-*
 Golbat
 
-**Seafloor_cavern_room 7 (Day) - Fishing**
+**Seafloor Cavern Room 7 (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -2610,9 +2671,10 @@ Wailmer
 Wailmer
 
 
-## Seafloor_cavern_room 8
 
-**Seafloor_cavern_room 8 (Day)**
+## Seafloor Cavern Room 8
+
+**Seafloor Cavern Room 8 (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2625,9 +2687,10 @@ Golbat
 Golbat
 
 
-## Seafloor_cavern_entrance
 
-**Seafloor_cavern_entrance (Day) - Water**
+## Seafloor Cavern Entrance
+
+**Seafloor Cavern Entrance (Day) - Water**
 *60%:-*
 Tentacool
 *30%:-*
@@ -2639,7 +2702,7 @@ Golbat
 *1%:-*
 Golbat
 
-**Seafloor_cavern_entrance (Day) - Fishing**
+**Seafloor Cavern Entrance (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -2658,9 +2721,10 @@ Wailmer
 Wailmer
 
 
-## Cave_of_origin_entrance
 
-**Cave_of_origin_entrance (Day)**
+## Cave Of Origin Entrance
+
+**Cave Of Origin Entrance (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2673,9 +2737,10 @@ Golbat
 Greninja, Golbat
 
 
-## Cave_of_origin_ 1 F
 
-**Cave_of_origin_ 1 F (Day)**
+## Cave Of Origin 1f
+
+**Cave Of Origin 1f (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2688,9 +2753,10 @@ Golbat, Tapu_lele
 Golbat
 
 
-## Cave_of_origin_unused_ruby_sapphire_map 1
 
-**Cave_of_origin_unused_ruby_sapphire_map 1 (Day)**
+## Cave Of Origin Unused Ruby Sapphire Map 1
+
+**Cave Of Origin Unused Ruby Sapphire Map 1 (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2703,9 +2769,10 @@ Golbat, Tapu_bulu
 Golbat
 
 
-## Cave_of_origin_unused_ruby_sapphire_map 2
 
-**Cave_of_origin_unused_ruby_sapphire_map 2 (Day)**
+## Cave Of Origin Unused Ruby Sapphire Map 2
+
+**Cave Of Origin Unused Ruby Sapphire Map 2 (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2718,9 +2785,10 @@ Golbat, Tapu_fini
 Golbat
 
 
-## Cave_of_origin_unused_ruby_sapphire_map 3
 
-**Cave_of_origin_unused_ruby_sapphire_map 3 (Day)**
+## Cave Of Origin Unused Ruby Sapphire Map 3
+
+**Cave Of Origin Unused Ruby Sapphire Map 3 (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2733,9 +2801,10 @@ Golbat, Tapu_koko
 Golbat
 
 
-## New_mauville_entrance
 
-**New_mauville_entrance (Day)**
+## New Mauville Entrance
+
+**New Mauville Entrance (Day)**
 *20%:-*
 Voltorb, Shinx
 *10%:-*
@@ -2748,9 +2817,10 @@ Voltorb, Magnemite
 Voltorb, Magneton
 
 
-## Safari_zone_southwest
 
-**Safari_zone_southwest (Day)**
+## Safari Zone Southwest
+
+**Safari Zone Southwest (Day)**
 *20%:-*
 Oddish, Tangela
 *10%:-*
@@ -2762,7 +2832,7 @@ Pikachu, Rhyhorn
 *1%:-*
 Pikachu, Gliscor
 
-**Safari_zone_southwest (Day) - Water**
+**Safari Zone Southwest (Day) - Water**
 *60%:-*
 Psyduck
 *30%:-*
@@ -2774,7 +2844,7 @@ Psyduck
 *1%:-*
 Psyduck
 
-**Safari_zone_southwest (Day) - Fishing**
+**Safari Zone Southwest (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -2793,9 +2863,10 @@ Seaking
 Seaking
 
 
-## Safari_zone_north
 
-**Safari_zone_north (Day)**
+## Safari Zone North
+
+**Safari Zone North (Day)**
 *20%:-*
 Phanpy, Oddish
 *10%:-*
@@ -2807,7 +2878,7 @@ Xatu, Heracross
 *1%:-*
 Kangaskhan, Heracross
 
-**Safari_zone_north (Day) - Rock smash**
+**Safari Zone North (Day) - Rock smash**
 *60%:-*
 Geodude
 *30%:-*
@@ -2820,9 +2891,10 @@ Geodude
 Geodude
 
 
-## Safari_zone_northwest
 
-**Safari_zone_northwest (Day)**
+## Safari Zone Northwest
+
+**Safari Zone Northwest (Day)**
 *20%:-*
 Rhyhorn, Oddish
 *10%:-*
@@ -2834,7 +2906,7 @@ Dodrio, Pinsir
 *1%:-*
 Dodrio, Pinsir
 
-**Safari_zone_northwest (Day) - Water**
+**Safari Zone Northwest (Day) - Water**
 *60%:-*
 Psyduck
 *30%:-*
@@ -2846,7 +2918,7 @@ Golduck
 *1%:-*
 Golduck
 
-**Safari_zone_northwest (Day) - Fishing**
+**Safari Zone Northwest (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -2865,9 +2937,10 @@ Seaking
 Seaking
 
 
-## Victory_road_b 1 F
 
-**Victory_road_b 1 F (Day)**
+## Victory Road B 1f
+
+**Victory Road B 1f (Day)**
 *20%:-*
 Golbat, Hariyama
 *10%:-*
@@ -2879,7 +2952,7 @@ Medicham, Mawile
 *1%:-*
 Lairon, Mawile
 
-**Victory_road_b 1 F (Day) - Rock smash**
+**Victory Road B 1f (Day) - Rock smash**
 *60%:-*
 Graveler
 *30%:-*
@@ -2892,9 +2965,10 @@ Graveler
 Graveler
 
 
-## Victory_road_b 2 F
 
-**Victory_road_b 2 F (Day)**
+## Victory Road B 2f
+
+**Victory Road B 2f (Day)**
 *20%:-*
 Golbat, Sableye
 *10%:-*
@@ -2906,7 +2980,7 @@ Lairon, Mawile
 *1%:-*
 Lairon, Mawile
 
-**Victory_road_b 2 F (Day) - Water**
+**Victory Road B 2f (Day) - Water**
 *60%:-*
 Golbat
 *30%:-*
@@ -2918,7 +2992,7 @@ Golbat
 *1%:-*
 Golbat
 
-**Victory_road_b 2 F (Day) - Fishing**
+**Victory Road B 2f (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -2937,9 +3011,10 @@ Whiscash
 Whiscash
 
 
-## Meteor_falls_ 1 F_ 1 R
 
-**Meteor_falls_ 1 F_ 1 R (Day)**
+## Meteor Falls 1f 1r
+
+**Meteor Falls 1f 1r (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -2951,7 +3026,7 @@ Lunatone
 *1%:-*
 Jangmo_o, Cosmog
 
-**Meteor_falls_ 1 F_ 1 R (Day) - Water**
+**Meteor Falls 1f 1r (Day) - Water**
 *60%:-*
 Zubat
 *30%:-*
@@ -2963,7 +3038,7 @@ Solrock
 *1%:-*
 Solrock
 
-**Meteor_falls_ 1 F_ 1 R (Day) - Fishing**
+**Meteor Falls 1f 1r (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -2982,9 +3057,10 @@ Barboach
 Barboach
 
 
-## Meteor_falls_ 1 F_ 2 R
 
-**Meteor_falls_ 1 F_ 2 R (Day)**
+## Meteor Falls 1f 2r
+
+**Meteor Falls 1f 2r (Day)**
 *20%:-*
 Golbat
 *10%:-*
@@ -2996,7 +3072,7 @@ Dratini
 *1%:-*
 Deino, Dragonite
 
-**Meteor_falls_ 1 F_ 2 R (Day) - Water**
+**Meteor Falls 1f 2r (Day) - Water**
 *60%:-*
 Golbat
 *30%:-*
@@ -3008,7 +3084,7 @@ Dratini
 *1%:-*
 Solrock
 
-**Meteor_falls_ 1 F_ 2 R (Day) - Fishing**
+**Meteor Falls 1f 2r (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3027,9 +3103,10 @@ Whiscash
 Whiscash
 
 
-## Meteor_falls_b 1 F_ 1 R
 
-**Meteor_falls_b 1 F_ 1 R (Day)**
+## Meteor Falls B 1f 1r
+
+**Meteor Falls B 1f 1r (Day)**
 *20%:-*
 Golbat
 *10%:-*
@@ -3041,7 +3118,7 @@ Axew, Gible
 *1%:-*
 Bagon, Oshawott
 
-**Meteor_falls_b 1 F_ 1 R (Day) - Water**
+**Meteor Falls B 1f 1r (Day) - Water**
 *60%:-*
 Golbat
 *30%:-*
@@ -3053,7 +3130,7 @@ Solrock
 *1%:-*
 Solrock
 
-**Meteor_falls_b 1 F_ 1 R (Day) - Fishing**
+**Meteor Falls B 1f 1r (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3072,9 +3149,10 @@ Whiscash
 Whiscash
 
 
-## Shoal_cave_low_tide_stairs_room
 
-**Shoal_cave_low_tide_stairs_room (Day)**
+## Shoal Cave Low Tide Stairs Room
+
+**Shoal Cave Low Tide Stairs Room (Day)**
 *20%:-*
 Zubat, Spheal
 *10%:-*
@@ -3087,9 +3165,10 @@ Golbat, Spheal
 Psyduck, Froslass
 
 
-## Shoal_cave_low_tide_lower_room
 
-**Shoal_cave_low_tide_lower_room (Day)**
+## Shoal Cave Low Tide Lower Room
+
+**Shoal Cave Low Tide Lower Room (Day)**
 *20%:-*
 Zubat, Spheal
 *10%:-*
@@ -3102,9 +3181,10 @@ Smoochum, Spheal
 Cubchoo, Snover
 
 
-## Shoal_cave_low_tide_inner_room
 
-**Shoal_cave_low_tide_inner_room (Day)**
+## Shoal Cave Low Tide Inner Room
+
+**Shoal Cave Low Tide Inner Room (Day)**
 *20%:-*
 Psyduck, Zubat
 *10%:-*
@@ -3116,7 +3196,7 @@ Vanillite, Cubchoo
 *1%:-*
 Cryogonal, Mamoswine
 
-**Shoal_cave_low_tide_inner_room (Day) - Water**
+**Shoal Cave Low Tide Inner Room (Day) - Water**
 *60%:-*
 Seel
 *30%:-*
@@ -3128,7 +3208,7 @@ Gyarados
 *1%:-*
 Lapras
 
-**Shoal_cave_low_tide_inner_room (Day) - Fishing**
+**Shoal Cave Low Tide Inner Room (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3147,9 +3227,10 @@ Dewgong
 Lapras
 
 
-## Shoal_cave_low_tide_entrance_room
 
-**Shoal_cave_low_tide_entrance_room (Day)**
+## Shoal Cave Low Tide Entrance Room
+
+**Shoal Cave Low Tide Entrance Room (Day)**
 *20%:-*
 Psyduck, Zubat
 *10%:-*
@@ -3161,7 +3242,7 @@ Seel, Dewgong
 *1%:-*
 Gyarados, Zigzagoon_galar
 
-**Shoal_cave_low_tide_entrance_room (Day) - Water**
+**Shoal Cave Low Tide Entrance Room (Day) - Water**
 *60%:-*
 Seel
 *30%:-*
@@ -3173,7 +3254,7 @@ Gyarados
 *1%:-*
 Slowking
 
-**Shoal_cave_low_tide_entrance_room (Day) - Fishing**
+**Shoal Cave Low Tide Entrance Room (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3192,9 +3273,10 @@ Dewgong
 Lapras
 
 
-## Lilycove_city
 
-**Lilycove_city (Day) - Water**
+## Lilycove City
+
+**Lilycove City (Day) - Water**
 *60%:-*
 Tentacool
 *30%:-*
@@ -3206,7 +3288,7 @@ Pelipper
 *1%:-*
 Pelipper
 
-**Lilycove_city (Day) - Fishing**
+**Lilycove City (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3225,9 +3307,10 @@ Wailmer
 Wailmer
 
 
-## Dewford_town
 
-**Dewford_town (Day) - Water**
+## Dewford Town
+
+**Dewford Town (Day) - Water**
 *60%:-*
 Tentacool
 *30%:-*
@@ -3239,7 +3322,7 @@ Pelipper
 *1%:-*
 Pelipper
 
-**Dewford_town (Day) - Fishing**
+**Dewford Town (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3258,9 +3341,10 @@ Wailmer
 Wailmer
 
 
-## Slateport_city
 
-**Slateport_city (Day) - Water**
+## Slateport City
+
+**Slateport City (Day) - Water**
 *60%:-*
 Tentacool
 *30%:-*
@@ -3272,7 +3356,7 @@ Pelipper
 *1%:-*
 Popplio
 
-**Slateport_city (Day) - Fishing**
+**Slateport City (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3291,9 +3375,10 @@ Wailmer
 Wailmer
 
 
-## Mossdeep_city
 
-**Mossdeep_city (Day) - Water**
+## Mossdeep City
+
+**Mossdeep City (Day) - Water**
 *60%:-*
 Tentacool
 *30%:-*
@@ -3305,7 +3390,7 @@ Pelipper
 *1%:-*
 Pelipper
 
-**Mossdeep_city (Day) - Fishing**
+**Mossdeep City (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3324,9 +3409,10 @@ Wailmer
 Wailmer
 
 
-## Pacifidlog_town
 
-**Pacifidlog_town (Day) - Water**
+## Pacifidlog Town
+
+**Pacifidlog Town (Day) - Water**
 *60%:-*
 Tentacool
 *30%:-*
@@ -3338,7 +3424,7 @@ Pelipper
 *1%:-*
 Vaporeon
 
-**Pacifidlog_town (Day) - Fishing**
+**Pacifidlog Town (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3357,9 +3443,10 @@ Wailmer
 Wailmer
 
 
-## Ever_grande_city
 
-**Ever_grande_city (Day) - Water**
+## Ever Grande City
+
+**Ever Grande City (Day) - Water**
 *60%:-*
 Tentacool
 *30%:-*
@@ -3371,7 +3458,7 @@ Pelipper
 *1%:-*
 Pelipper
 
-**Ever_grande_city (Day) - Fishing**
+**Ever Grande City (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3390,9 +3477,10 @@ Wailmer
 Wailmer
 
 
-## Petalburg_city
 
-**Petalburg_city (Day) - Water**
+## Petalburg City
+
+**Petalburg City (Day) - Water**
 *60%:-*
 Marill
 *30%:-*
@@ -3404,7 +3492,7 @@ Marill
 *1%:-*
 Marill
 
-**Petalburg_city (Day) - Fishing**
+**Petalburg City (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3423,9 +3511,10 @@ Corphish
 Corphish
 
 
-## Underwater_route 124
 
-**Underwater_route 124 (Day) - Water**
+## Underwater Route 124
+
+**Underwater Route 124 (Day) - Water**
 *60%:-*
 Clamperl
 *30%:-*
@@ -3438,9 +3527,10 @@ Relicanth
 Relicanth
 
 
-## Shoal_cave_low_tide_ice_room
 
-**Shoal_cave_low_tide_ice_room (Day)**
+## Shoal Cave Low Tide Ice Room
+
+**Shoal Cave Low Tide Ice Room (Day)**
 *20%:-*
 Vanillite, Spheal
 *10%:-*
@@ -3453,9 +3543,10 @@ Golbat, Bergmite
 Glaceon, Amaura
 
 
-## Sky_pillar_ 1 F
 
-**Sky_pillar_ 1 F (Day)**
+## Sky Pillar 1f
+
+**Sky Pillar 1f (Day)**
 *20%:-*
 Sableye, Golbat
 *10%:-*
@@ -3468,9 +3559,10 @@ Claydol
 Claydol
 
 
-## Sootopolis_city
 
-**Sootopolis_city (Day) - Water**
+## Sootopolis City
+
+**Sootopolis City (Day) - Water**
 *60%:-*
 Magikarp
 *30%:-*
@@ -3482,7 +3574,7 @@ Piplup
 *1%:-*
 Totodile
 
-**Sootopolis_city (Day) - Fishing**
+**Sootopolis City (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3501,9 +3593,10 @@ Gyarados
 Gyarados
 
 
-## Sky_pillar_ 3 F
 
-**Sky_pillar_ 3 F (Day)**
+## Sky Pillar 3f
+
+**Sky Pillar 3f (Day)**
 *20%:-*
 Sableye, Golbat
 *10%:-*
@@ -3516,9 +3609,10 @@ Claydol
 Claydol
 
 
-## Sky_pillar_ 5 F
 
-**Sky_pillar_ 5 F (Day)**
+## Sky Pillar 5f
+
+**Sky Pillar 5f (Day)**
 *20%:-*
 Sableye, Golbat
 *10%:-*
@@ -3531,9 +3625,10 @@ Claydol, Altaria
 Altaria
 
 
-## Safari_zone_southeast
 
-**Safari_zone_southeast (Day)**
+## Safari Zone Southeast
+
+**Safari Zone Southeast (Day)**
 *20%:-*
 Sunkern, Kangaskhan
 *10%:-*
@@ -3545,7 +3640,7 @@ Stantler, Gligar
 *1%:-*
 Stantler, Scyther
 
-**Safari_zone_southeast (Day) - Water**
+**Safari Zone Southeast (Day) - Water**
 *60%:-*
 Wooper
 *30%:-*
@@ -3557,7 +3652,7 @@ Marill
 *1%:-*
 Quagsire
 
-**Safari_zone_southeast (Day) - Fishing**
+**Safari Zone Southeast (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3576,9 +3671,10 @@ Remoraid
 Octillery
 
 
-## Safari_zone_northeast
 
-**Safari_zone_northeast (Day)**
+## Safari Zone Northeast
+
+**Safari Zone Northeast (Day)**
 *20%:-*
 Aipom, Teddiursa
 *10%:-*
@@ -3590,7 +3686,7 @@ Houndour, Miltank
 *1%:-*
 Glameow, Larvitar
 
-**Safari_zone_northeast (Day) - Rock smash**
+**Safari Zone Northeast (Day) - Rock smash**
 *60%:-*
 Shuckle
 *30%:-*
@@ -3603,9 +3699,10 @@ Shuckle
 Shuckle
 
 
-## Magma_hideout_ 1 F
 
-**Magma_hideout_ 1 F (Day)**
+## Magma Hideout 1f
+
+**Magma Hideout 1f (Day)**
 *20%:-*
 Geodude, Torkoal
 *10%:-*
@@ -3618,9 +3715,10 @@ Graveler
 Graveler
 
 
-## Magma_hideout_ 2 F_ 1 R
 
-**Magma_hideout_ 2 F_ 1 R (Day)**
+## Magma Hideout 2f 1r
+
+**Magma Hideout 2f 1r (Day)**
 *20%:-*
 Geodude, Torkoal
 *10%:-*
@@ -3633,9 +3731,10 @@ Graveler
 Graveler
 
 
-## Magma_hideout_ 2 F_ 2 R
 
-**Magma_hideout_ 2 F_ 2 R (Day)**
+## Magma Hideout 2f 2r
+
+**Magma Hideout 2f 2r (Day)**
 *20%:-*
 Geodude, Torkoal
 *10%:-*
@@ -3648,9 +3747,10 @@ Graveler, Magby
 Graveler, Alakazam
 
 
-## Magma_hideout_ 3 F_ 1 R
 
-**Magma_hideout_ 3 F_ 1 R (Day)**
+## Magma Hideout 3f 1r
+
+**Magma Hideout 3f 1r (Day)**
 *20%:-*
 Geodude, Torkoal
 *10%:-*
@@ -3663,9 +3763,10 @@ Graveler
 Graveler, Blacephalon
 
 
-## Magma_hideout_ 3 F_ 2 R
 
-**Magma_hideout_ 3 F_ 2 R (Day)**
+## Magma Hideout 3f 2r
+
+**Magma Hideout 3f 2r (Day)**
 *20%:-*
 Geodude, Torkoal
 *10%:-*
@@ -3678,9 +3779,10 @@ Graveler
 Steelix, Tepig
 
 
-## Magma_hideout_ 4 F
 
-**Magma_hideout_ 4 F (Day)**
+## Magma Hideout 4f
+
+**Magma Hideout 4f (Day)**
 *20%:-*
 Geodude, Torkoal
 *10%:-*
@@ -3693,9 +3795,10 @@ Graveler
 Graveler, Tepig
 
 
-## Magma_hideout_ 3 F_ 3 R
 
-**Magma_hideout_ 3 F_ 3 R (Day)**
+## Magma Hideout 3f 3r
+
+**Magma Hideout 3f 3r (Day)**
 *20%:-*
 Geodude, Torkoal
 *10%:-*
@@ -3708,9 +3811,10 @@ Graveler
 Graveler
 
 
-## Magma_hideout_ 2 F_ 3 R
 
-**Magma_hideout_ 2 F_ 3 R (Day)**
+## Magma Hideout 2f 3r
+
+**Magma Hideout 2f 3r (Day)**
 *20%:-*
 Geodude, Torkoal
 *10%:-*
@@ -3723,9 +3827,10 @@ Graveler
 Slugma, Chimchar
 
 
-## Mirage_tower_ 1 F
 
-**Mirage_tower_ 1 F (Day)**
+## Mirage Tower 1f
+
+**Mirage Tower 1f (Day)**
 *20%:-*
 Sandshrew, Trapinch
 *10%:-*
@@ -3738,9 +3843,10 @@ Sandshrew, Trapinch
 Sandshrew, Trapinch
 
 
-## Mirage_tower_ 2 F
 
-**Mirage_tower_ 2 F (Day)**
+## Mirage Tower 2f
+
+**Mirage Tower 2f (Day)**
 *20%:-*
 Sandshrew, Trapinch
 *10%:-*
@@ -3753,9 +3859,10 @@ Sandshrew, Trapinch
 Sandshrew, Trapinch
 
 
-## Mirage_tower_ 3 F
 
-**Mirage_tower_ 3 F (Day)**
+## Mirage Tower 3f
+
+**Mirage Tower 3f (Day)**
 *20%:-*
 Sandshrew, Trapinch
 *10%:-*
@@ -3768,9 +3875,10 @@ Sandshrew, Trapinch
 Sandshrew, Trapinch
 
 
-## Mirage_tower_ 4 F
 
-**Mirage_tower_ 4 F (Day)**
+## Mirage Tower 4f
+
+**Mirage Tower 4f (Day)**
 *20%:-*
 Sandshrew, Trapinch
 *10%:-*
@@ -3783,9 +3891,10 @@ Sandshrew, Trapinch
 Sandshrew, Trapinch
 
 
-## Desert_underpass
 
-**Desert_underpass (Day)**
+## Desert Underpass
+
+**Desert Underpass (Day)**
 *20%:-*
 Diglett, Whismur
 *10%:-*
@@ -3798,9 +3907,10 @@ Whismur, Ditto
 Loudred, Ditto
 
 
-## Artisan_cave_b 1 F
 
-**Artisan_cave_b 1 F (Day)**
+## Artisan Cave B 1f
+
+**Artisan Cave B 1f (Day)**
 *20%:-*
 Smeargle, Murkrow
 *10%:-*
@@ -3813,9 +3923,10 @@ Smeargle, Steelix
 Aerodactyl, Umbreon
 
 
-## Artisan_cave_ 1 F
 
-**Artisan_cave_ 1 F (Day)**
+## Artisan Cave 1f
+
+**Artisan Cave 1f (Day)**
 *20%:-*
 Smeargle, Mime_jr
 *10%:-*
@@ -3828,9 +3939,10 @@ Smeargle
 Mr_mime, Kabuto
 
 
-## Altering_cave
 
-**Altering_cave (Day)**
+## Altering Cave
+
+**Altering Cave (Day)**
 *20%:-*
 Smeargle
 *10%:-*
@@ -3843,9 +3955,10 @@ Smeargle
 Smeargle
 
 
-## Meteor_falls_stevens_cave
 
-**Meteor_falls_stevens_cave (Day)**
+## Meteor Falls Stevens Cave
+
+**Meteor Falls Stevens Cave (Day)**
 *20%:-*
 Omanyte, Kabuto
 *10%:-*
@@ -3858,15 +3971,18 @@ Larvitar, Melmetal
 Nihilego, Zeraora
 
 
-## Shoal_cave_high_tide_inner_room
+
+## Shoal Cave High Tide Inner Room
 
 
-## Shoal_cave_high_tide_entrance_room
+
+## Shoal Cave High Tide Entrance Room
 
 
-## Silver_island_forest
 
-**Silver_island_forest (Day)**
+## Silver Island Forest
+
+**Silver Island Forest (Day)**
 *20%:-*
 Caterpie, Weedle
 *10%:-*
@@ -3878,7 +3994,7 @@ Drowzee, Venonat
 *1%:-*
 Kleavor, Pinsir
 
-**Silver_island_forest (Day) - Fishing**
+**Silver Island Forest (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -3897,9 +4013,10 @@ Magikarp
 Magikarp
 
 
-## Silver_island_forest_ 2
 
-**Silver_island_forest_ 2 (Day)**
+## Silver Island Forest 2
+
+**Silver Island Forest 2 (Day)**
 *20%:-*
 Kricketot, Combee
 *10%:-*
@@ -3912,9 +4029,10 @@ Joltik, Karrablast
 Durant, Genesect
 
 
-## Silver_island_forest_ 3
 
-**Silver_island_forest_ 3 (Day)**
+## Silver Island Forest 3
+
+**Silver Island Forest 3 (Day)**
 *20%:-*
 Shelmet, Larvesta
 *10%:-*
@@ -3927,9 +4045,10 @@ Fomantis, Pikachu_alola
 Buzzwole, Pheromosa
 
 
-## Silver_island_plateau
 
-**Silver_island_plateau (Day)**
+## Silver Island Plateau
+
+**Silver Island Plateau (Day)**
 *20%:-*
 Mankey, Tyrogue
 *10%:-*
@@ -3942,9 +4061,10 @@ Pancham, Riolu
 Virizion, Cobalion
 
 
-## Silver_island_plateau_ 2
 
-**Silver_island_plateau_ 2 (Day)**
+## Silver Island Plateau 2
+
+**Silver Island Plateau 2 (Day)**
 *20%:-*
 Mankey
 *10%:-*
@@ -3957,9 +4077,10 @@ Riolu, Meloetta
 Marshadow, Keldeo
 
 
-## Silver_tunnel
 
-**Silver_tunnel (Day)**
+## Silver Tunnel
+
+**Silver Tunnel (Day)**
 *20%:-*
 Golbat
 *10%:-*
@@ -3972,9 +4093,10 @@ Swinub
 Mamoswine, Dratini
 
 
-## Silver_island_mountain
 
-**Silver_island_mountain (Day)**
+## Silver Island Mountain
+
+**Silver Island Mountain (Day)**
 *20%:-*
 Roggenrola
 *10%:-*
@@ -3986,7 +4108,7 @@ Archen, Tyrunt
 *1%:-*
 Aerodactyl
 
-**Silver_island_mountain (Night)**
+**Silver Island Mountain (Night)**
 *20%:-*
 Shieldon
 *10%:-*
@@ -3999,9 +4121,10 @@ Stakataka, Archen
 Aerodactyl
 
 
-## Silver_island_depths
 
-**Silver_island_depths (Day)**
+## Silver Island Depths
+
+**Silver Island Depths (Day)**
 *20%:-*
 Slugma, Growlithe
 *10%:-*
@@ -4014,9 +4137,10 @@ Rapidash
 Infernape, Charizard
 
 
-## Silver_island_hills
 
-**Silver_island_hills (Day)**
+## Silver Island Hills
+
+**Silver Island Hills (Day)**
 *20%:-*
 Ekans
 *10%:-*
@@ -4028,7 +4152,7 @@ Skrelp, Carnivine
 *1%:-*
 Mareanie, Azelf
 
-**Silver_island_hills (Day) - Fishing**
+**Silver Island Hills (Day) - Fishing**
 *70%:-*
 Qwilfish
 *60%:-*
@@ -4047,9 +4171,10 @@ Nihilego
 Nihilego
 
 
-## Silver_island_tomb
 
-**Silver_island_tomb (Day)**
+## Silver Island Tomb
+
+**Silver Island Tomb (Day)**
 *20%:-*
 Klink, Honedge
 *10%:-*
@@ -4062,9 +4187,10 @@ Magearna, Klinklang
 Kartana, Celesteela
 
 
-## Underwater_route 127
 
-**Underwater_route 127 (Day) - Water**
+## Underwater Route 127
+
+**Underwater Route 127 (Day) - Water**
 *60%:-*
 Starmie
 *30%:-*
@@ -4077,9 +4203,10 @@ Horsea
 Gyarados
 
 
-## Silver_island
 
-**Silver_island (Day)**
+## Silver Island
+
+**Silver Island (Day)**
 *20%:-*
 Raticate_alola, Meowth
 *10%:-*
@@ -4092,12 +4219,14 @@ Stantler, Miltank
 Snorlax, Porygon
 
 
-## Faraway_island_interior
+
+## Faraway Island Interior
 
 
-## Silver_island_route
 
-**Silver_island_route (Day)**
+## Silver Island Route
+
+**Silver Island Route (Day)**
 *20%:-*
 Sneasel
 *10%:-*
@@ -4110,9 +4239,10 @@ Froakie, Clauncher
 Rowlet, Reshiram
 
 
-## Abandoned_ship_corridors_ 1 F
 
-**Abandoned_ship_corridors_ 1 F (Day)**
+## Abandoned Ship Corridors 1f
+
+**Abandoned Ship Corridors 1f (Day)**
 *20%:-*
 Magnemite
 *10%:-*
@@ -4125,9 +4255,10 @@ Magneton, Beldum
 Beldum
 
 
-## Abandoned_ship_rooms_ 1 F
 
-**Abandoned_ship_rooms_ 1 F (Day)**
+## Abandoned Ship Rooms 1f
+
+**Abandoned Ship Rooms 1f (Day)**
 *20%:-*
 Magnemite
 *10%:-*
@@ -4140,9 +4271,10 @@ Magneton, Eevee
 Eevee
 
 
-## Abandoned_ship_corridors_b 1 F
 
-**Abandoned_ship_corridors_b 1 F (Day)**
+## Abandoned Ship Corridors B 1f
+
+**Abandoned Ship Corridors B 1f (Day)**
 *20%:-*
 Raticate
 *10%:-*
@@ -4155,9 +4287,10 @@ Magneton, Ditto
 Ditto
 
 
-## Abandoned_ship_underwater 1
 
-**Abandoned_ship_underwater 1 (Day) - Water**
+## Abandoned Ship Underwater 1
+
+**Abandoned Ship Underwater 1 (Day) - Water**
 *60%:-*
 Goldeen
 *30%:-*
@@ -4170,9 +4303,10 @@ Horsea
 Kingdra
 
 
-## Abandoned_ship_captains_office
 
-**Abandoned_ship_captains_office (Day)**
+## Abandoned Ship Captains Office
+
+**Abandoned Ship Captains Office (Day)**
 *20%:-*
 Magnemite
 *10%:-*
@@ -4185,9 +4319,10 @@ Magneton, Porygon
 Porygon, Metagross
 
 
-## Abandoned_ship_hidden_floor_rooms
 
-**Abandoned_ship_hidden_floor_rooms (Day)**
+## Abandoned Ship Hidden Floor Rooms
+
+**Abandoned Ship Hidden Floor Rooms (Day)**
 *20%:-*
 Magnemite
 *10%:-*
@@ -4200,9 +4335,10 @@ Magneton, Lickitung
 Lickitung, Lickilicky
 
 
-## Abandoned_ship_deck
 
-**Abandoned_ship_deck (Day)**
+## Abandoned Ship Deck
+
+**Abandoned Ship Deck (Day)**
 *20%:-*
 Magnemite
 *10%:-*
@@ -4215,9 +4351,10 @@ Rotom_mow, Rotom_heat
 Rotom_frost, Rotom_fan
 
 
-## Silver_falls
 
-**Silver_falls (Day)**
+## Silver Falls
+
+**Silver Falls (Day)**
 *20%:-*
 Vullaby, Rattata
 *10%:-*
@@ -4229,7 +4366,7 @@ Goomy, Druddigon
 *1%:-*
 Gible, Goomy
 
-**Silver_falls (Day) - Water**
+**Silver Falls (Day) - Water**
 *60%:-*
 Tympole
 *30%:-*
@@ -4241,7 +4378,7 @@ Feebas
 *1%:-*
 Articuno
 
-**Silver_falls (Day) - Fishing**
+**Silver Falls (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -4259,7 +4396,7 @@ Corsola
 *1%:-*
 Sharpedo
 
-**Silver_falls (Night)**
+**Silver Falls (Night)**
 *20%:-*
 Golbat, Rattata
 *10%:-*
@@ -4271,7 +4408,7 @@ Aipom, Deino
 *1%:-*
 Victini, Rufflet
 
-**Silver_falls (Night) - Water**
+**Silver Falls (Night) - Water**
 *60%:-*
 Tympole
 *30%:-*
@@ -4283,7 +4420,7 @@ Feebas
 *1%:-*
 Articuno
 
-**Silver_falls (Night) - Fishing**
+**Silver Falls (Night) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -4302,9 +4439,10 @@ Corsola
 Sharpedo
 
 
-## Dewford_jungle
 
-**Dewford_jungle (Day)**
+## Dewford Jungle
+
+**Dewford Jungle (Day)**
 *20%:-*
 Wurmple, Morelull
 *10%:-*
@@ -4316,7 +4454,7 @@ Mimikyu, Krabby
 *1%:-*
 Krabby, Rowlet
 
-**Dewford_jungle (Day) - Water**
+**Dewford Jungle (Day) - Water**
 *60%:-*
 Lotad
 *30%:-*
@@ -4328,7 +4466,7 @@ Lombre
 *1%:-*
 Lombre
 
-**Dewford_jungle (Night)**
+**Dewford Jungle (Night)**
 *20%:-*
 Corphish, Morelull
 *10%:-*
@@ -4340,7 +4478,7 @@ Krabby
 *1%:-*
 Mudkip, Krabby
 
-**Dewford_jungle (Night) - Water**
+**Dewford Jungle (Night) - Water**
 *60%:-*
 Lotad
 *30%:-*
@@ -4353,9 +4491,10 @@ Lombre
 Lombre
 
 
-## Volcanic_tunnel
 
-**Volcanic_tunnel (Day)**
+## Volcanic Tunnel
+
+**Volcanic Tunnel (Day)**
 *20%:-*
 Ponyta, Slugma
 *10%:-*
@@ -4368,15 +4507,18 @@ Torkoal, Litten
 Heatmor, Terrakion
 
 
-## Terra_cave_end
+
+## Terra Cave End
 
 
-## Marine_cave_end
+
+## Marine Cave End
 
 
-## Underwater_route 134
 
-**Underwater_route 134 (Day) - Water**
+## Underwater Route 134
+
+**Underwater Route 134 (Day) - Water**
 *60%:-*
 Mantyke
 *30%:-*
@@ -4389,9 +4531,10 @@ Dewpider
 Shellos
 
 
-## Sage_island_gate
 
-**Sage_island_gate (Day)**
+## Sage Island Gate
+
+**Sage Island Gate (Day)**
 *20%:-*
 Bouffalant, Bunnelby
 *10%:-*
@@ -4403,7 +4546,7 @@ Abomasnow, Absol
 *1%:-*
 Absol, Type_null
 
-**Sage_island_gate (Night)**
+**Sage Island Gate (Night)**
 *20%:-*
 Yungoos
 *10%:-*
@@ -4416,9 +4559,10 @@ Abomasnow, Absol
 Absol, Meloetta
 
 
-## Sage_valley
 
-**Sage_valley (Day)**
+## Sage Valley
+
+**Sage Valley (Day)**
 *20%:-*
 Munna
 *10%:-*
@@ -4430,7 +4574,7 @@ Oranguru, Sandygast
 *1%:-*
 Sandygast, Mesprit
 
-**Sage_valley (Night)**
+**Sage Valley (Night)**
 *20%:-*
 Morelull
 *10%:-*
@@ -4443,9 +4587,10 @@ Absol, Sandygast
 Cosmog, Sandygast
 
 
-## Glacial_path
 
-**Glacial_path (Day)**
+## Glacial Path
+
+**Glacial Path (Day)**
 *20%:-*
 Swinub, Vanillite
 *10%:-*
@@ -4458,9 +4603,10 @@ Mamoswine
 Dhelmise, Cryogonal
 
 
-## Sage_valley_ice_caverns
 
-**Sage_valley_ice_caverns (Day)**
+## Sage Valley Ice Caverns
+
+**Sage Valley Ice Caverns (Day)**
 *20%:-*
 Xatu
 *10%:-*
@@ -4473,9 +4619,10 @@ Bergmite
 Meloetta, Hitmontop
 
 
-## Sage_mountains
 
-**Sage_mountains (Day)**
+## Sage Mountains
+
+**Sage Mountains (Day)**
 *20%:-*
 Vanillite, Abomasnow
 *10%:-*
@@ -4487,7 +4634,7 @@ Ninetales_alola, Bergmite
 *1%:-*
 Glaceon, Absol
 
-**Sage_mountains (Night)**
+**Sage Mountains (Night)**
 *20%:-*
 Vanillite, Abomasnow
 *10%:-*
@@ -4500,9 +4647,10 @@ Ninetales_alola, Bergmite
 Glalie, Froslass
 
 
-## Northern_cape
 
-**Northern_cape (Day) - Water**
+## Northern Cape
+
+**Northern Cape (Day) - Water**
 *60%:-*
 Feebas
 *30%:-*
@@ -4515,9 +4663,10 @@ Milotic
 Celebi
 
 
-## Battle_frontier_outside_east
 
-**Battle_frontier_outside_east (Day) - Water**
+## Battle Frontier Outside East
+
+**Battle Frontier Outside East (Day) - Water**
 *60%:-*
 Phione
 *30%:-*
@@ -4529,7 +4678,7 @@ Manaphy
 *1%:-*
 Uxie
 
-**Battle_frontier_outside_east (Day) - Fishing**
+**Battle Frontier Outside East (Day) - Fishing**
 *70%:-*
 Magikarp
 *60%:-*
@@ -4548,9 +4697,10 @@ Gyarados
 Wailmer
 
 
-## Ancient_lake
 
-**Ancient_lake (Day)**
+## Ancient Lake
+
+**Ancient Lake (Day)**
 *20%:-*
 Crobat
 *10%:-*
@@ -4562,7 +4712,7 @@ Dugtrio_alola, Xatu
 *1%:-*
 Tapu_fini, Aggron
 
-**Ancient_lake (Day) - Water**
+**Ancient Lake (Day) - Water**
 *60%:-*
 Sharpedo
 *30%:-*
@@ -4574,7 +4724,7 @@ Lapras
 *1%:-*
 Gengar
 
-**Ancient_lake (Day) - Fishing**
+**Ancient Lake (Day) - Fishing**
 *70%:-*
 Sharpedo
 *60%:-*
@@ -4593,9 +4743,10 @@ Sharpedo
 Feebas
 
 
-## New_hoenn_uroute 1
 
-**New_hoenn_uroute 1 (Day)**
+## New Hoenn Uroute 1
+
+**New Hoenn Uroute 1 (Day)**
 *20%:-*
 Crobat
 *10%:-*
@@ -4608,9 +4759,10 @@ Krokorok, Exploud
 Tapu_bulu, Gardevoir
 
 
-## Silver_island_mountain_ 2 F
 
-**Silver_island_mountain_ 2 F (Day)**
+## Silver Island Mountain 2f
+
+**Silver Island Mountain 2f (Day)**
 *20%:-*
 Shieldon, Tyrunt
 *10%:-*
@@ -4623,9 +4775,10 @@ Stakataka, Kartana
 Aerodactyl, Thundurus
 
 
-## Flower_valley
 
-**Flower_valley (Day)**
+## Flower Valley
+
+**Flower Valley (Day)**
 *20%:-*
 Aipom, Gastly
 *10%:-*
@@ -4637,7 +4790,7 @@ Gallade, Zygarde
 *1%:-*
 Jirachi, Hoopa
 
-**Flower_valley (Day) - Water**
+**Flower Valley (Day) - Water**
 *60%:-*
 Barboach
 *30%:-*
@@ -4649,7 +4802,7 @@ Luvdisc
 *1%:-*
 Luvdisc
 
-**Flower_valley (Day) - Fishing**
+**Flower Valley (Day) - Fishing**
 *70%:-*
 Goldeen
 *60%:-*
@@ -4668,9 +4821,10 @@ Luvdisc
 Luvdisc
 
 
-## Unknown_slab
 
-**Unknown_slab (Day)**
+## Unknown Slab
+
+**Unknown Slab (Day)**
 *20%:-*
 Zubat
 *10%:-*
@@ -4683,9 +4837,10 @@ Zubat
 Zygarde_10_aura_break, Zygarde_10_power_construct
 
 
-## Silver_island_depths_ 2
 
-**Silver_island_depths_ 2 (Day)**
+## Silver Island Depths 2
+
+**Silver Island Depths 2 (Day)**
 *20%:-*
 Ponyta
 *10%:-*
@@ -4696,4 +4851,3 @@ Litleo, Litten
 Litleo, Salandit
 *1%:-*
 Victini, Salandit
-
