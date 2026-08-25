@@ -2,8 +2,10 @@
 <img width="960" height="640" alt="image" src="https://github.com/user-attachments/assets/61f5e397-2df0-402c-b609-ac4701b953af" />
 
 
-This ROM Hack is an Enhancement and Addition type rom hack of Pokemon Emerald.
+This ROM Hack is an Enhancement and Modern Upgrade rom hack of Pokemon Emerald.
 
+
+Join our discord server [through this link.](https://discord.gg/dw8jM9Yqrd)
 
 ## Quickly find what you need:-
 1. For a list of features:[[Features]]
