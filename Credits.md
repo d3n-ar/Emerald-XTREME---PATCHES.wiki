@@ -1,0 +1,21 @@
+## Owner:-
+D3N AR [also the only developer]
+
+
+## Engine:-
+RH-Hideout's pokeemerald-expansion 1.16.1
+
+
+## Battle Backgrounds:-
+- WesleyFG - original creator
+- Lil Dill, Phantonomy and Rest of HnS Developmen
+
+
+## Ash Object:-
+- Alan Flygon: creator
+- Pkmntrainerspriterc: For the rough sprite sheet
+
+
+## Special Trainer:-
+- MrHolmes
+- LilyHarp
