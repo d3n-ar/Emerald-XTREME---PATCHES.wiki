@@ -8,6 +8,7 @@ This ROM Hack is an Enhancement and Modern Upgrade rom hack of Pokemon Emerald.
 Join our discord server [through this link.](https://discord.gg/dw8jM9Yqrd)
 
 ## Quickly find what you need:-
-1. For a list of features:[[Features]]
+1. For a list of features: [[Features]]
 2. To check wild encounters: [[Wild Encounters]]
 3. To check TM and HM list: [[TM and HM list]]
+4. For Credits: [[Credits]]
