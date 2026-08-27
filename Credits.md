@@ -8,7 +8,7 @@ RH-Hideout's pokeemerald-expansion 1.16.1
 
 ## Battle Backgrounds:-
 - WesleyFG - original creator
-- Lil Dill, Phantonomy and Rest of HnS Developmen
+- Lil Dill, Phantonomy and Rest of HnS-Development
 
 
 ## Ash Object:-
