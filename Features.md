@@ -16,7 +16,7 @@
 6. Follow Pokemon, 
 7. Reusable TMs,
 8. 50 new custom TMs. See list at [[TM and HM list]],
-9. HM moves cane be forgotten.
+9. HM moves can be forgotten.
 10. Move relearner and Pokemon Renaming in menu.
 11. Terastallization.
 
