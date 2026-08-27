@@ -16,6 +16,10 @@ RH-Hideout's pokeemerald-expansion 1.16.1
 - Pkmntrainerspriterc: For the rough sprite sheet
 
 
-## Special Trainer:-
+## Special Trainers:-
 - MrHolmes
 - LilyHarp
+- Shucks
+- Nightslasher
+- Ripethan
+- NeighborMan_2
