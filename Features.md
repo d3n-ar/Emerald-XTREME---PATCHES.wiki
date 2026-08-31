@@ -39,3 +39,8 @@ This resets every day.
 9. Multiple new maps in Hoenn.
 10. Sky Battles.
 11. HnS Battle Backgrounds.
+
+## Misc Stuff:-
+1. Berries keep repeating their cycle
+2. Black 2 Map pop ups
+3. Shiny Rate is 1 in 4096
