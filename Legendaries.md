@@ -87,3 +87,38 @@ Several legendary Pokemon have been banned from entering the BATTLE FRONTIER. He
 | Heatran | No |
 | Regigigas | No |
 | Cresselia | No |
+| Cobalion | No |
+| Terrakion | No |
+| Virizion | No |
+| Tornadus | No |
+| Thundurus | No |
+| Landorus | No |
+| Victini | Yes |
+| Reshiram | Yes |
+| Zekrom | Yes |
+| Kyurem | Yes |
+| Keldeo | Yes |
+| Meloetta | Yes |
+| Genesect | Yes |
+| Xerneas | Yes |
+| Yveltal | Yes |
+| Zygarde | Yes |
+| Diancie | Yes |
+| Hoopa | Yes |
+| Volcanion | Yes |
+| Type: Null | No |
+| Silvally | No |
+| Tapu Koko | No |
+| Tapu Lele | No |
+| Tapu Bulu | No |
+| Tapu Fini | No |
+| Cosmog | Yes |
+| Cosmoem | Yes |
+| Solgaleo | Yes |
+| Lunala | Yes |
+| Necrozma | Yes |
+| Magearna | Yes |
+| Marshadow | Yes |
+| Zeraora | Yes |
+| Meltan | Yes |
+| Melmetal | Yes |
