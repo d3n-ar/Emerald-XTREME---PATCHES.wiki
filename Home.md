@@ -11,5 +11,5 @@ Join our discord server [through this link.](https://discord.gg/dw8jM9Yqrd)
 1. For a list of features: [[Features]]
 2. To check wild encounters: [[Wild Encounters]]
 3. To check TM and HM list: [[TM and HM list]]
-4. Information regarding Legendaries:- [[Legendary]]
+4. Information regarding Legendaries:- [[Legendaries]]
 5. For Credits: [[Credits]]
