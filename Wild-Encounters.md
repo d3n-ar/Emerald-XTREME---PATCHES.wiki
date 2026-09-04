@@ -1,4 +1,4 @@
->Note: As of right now, Morning, Day and Evening encounters are the same.
+>Note: As of right now, Morning, Day and Evening encounters are the same. If any time group is not mentioned, Day time group is used by default.
 
 
 ## Route 101
