@@ -16,6 +16,10 @@ RH-Hideout's pokeemerald-expansion 1.16.1
 - Pkmntrainerspriterc: For the rough sprite sheet
 
 
+## Play testers:-
+- LilyHarp
+- MikeyB
+
 ## Special Trainers:-
 - MrHolmes
 - LilyHarp
